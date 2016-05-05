@@ -1,7 +1,7 @@
 # Knowlege
 
 ## Android
-* [[android: Get root]]
+* [[Get root|android: Get root]]
 
 ## Linux
-* [[linux: Makefile]]
+* [[Makefile|linux: Makefile]]
