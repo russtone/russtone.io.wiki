@@ -1,7 +1,7 @@
 # Knowlege
 
 ## Android
-* [Get root](android/get-root.md)
+* [Get root](android:-Get-root)
 
 ## Linux
 * [Makefile](linux/makefile.md)
