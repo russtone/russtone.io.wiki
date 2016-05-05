@@ -4,4 +4,4 @@
 * [[android: Get root]]
 
 ## Linux
-* [Makefile](linux/makefile.md)
+* [[linux: Makefile]]
